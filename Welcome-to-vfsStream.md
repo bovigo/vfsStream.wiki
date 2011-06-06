@@ -1,16 +1,14 @@
 ![vfsStream logo](http://vfs.bovigo.org/img/vfs_logo150.gif)
 
-# Welcome to vfsStream
-
 vfsStream is a stream wrapper for a virtual file system that may be helpful in unit tests to mock the real file system. It can be used with any unit test framework, like [PHPUnit](http://phpunit.de/) or [SimpleTest](http://simpletest.org/).
 
 ## Get started
 
- * [vfsStreamDocsInstall Download and install vfsStream]
- * [vfsStreamDocsExample Learn from an example]
- * [vfsStreamDocsFilemode Support for file modes, users and groups]
- * [vfsStreamDocsFilemodeExample Example for using file mode support]
- * [vfsStreamDocsKnownIssues Known issues]
+ * [Download and install vfsStream](Install)
+ * [Learn from an example](Example)
+ * [Support for file modes, users and groups](Filemode)
+ * [Example for using file mode support](FilemodeExample)
+ * [Known issues](KnownIssues)
 
 ## Latest news
 
