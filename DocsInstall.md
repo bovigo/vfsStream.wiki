@@ -1,6 +1,6 @@
 # Download and install vfsStream
 
-vfsStream can be installed using the [http://pear.php.net](PEAR installer) from http://pear.php-tools.net/.
+vfsStream can be installed using the [PEAR Installer](http://pear.php.net/) from http://pear.php-tools.net/.
 
 If the PEAR installer is available on your system, you only need to execute the following commands:
 
