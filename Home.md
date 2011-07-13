@@ -6,11 +6,11 @@ vfsStream is a stream wrapper for a virtual file system that may be helpful in u
 
 ## Get started
 
- * [Download and install vfsStream](Install)
- * [Learn from an example](Example)
- * [Support for file modes, users and groups](Filemode)
- * [Example for using file mode support](FilemodeExample)
- * [Known issues](KnownIssues)
+ * [[Install]] Download and install vfsStream
+ * [[Example]] Learn from an example
+ * [[Filemode]] Support for file modes, users and groups
+ * [[FilemodeExample]] Example for using file mode support
+ * [[KnownIssues]] Known issues
 
 ## Latest news
 
