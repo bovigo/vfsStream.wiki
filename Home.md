@@ -10,6 +10,7 @@ vfsStream is a stream wrapper for a virtual file system that may be helpful in u
  * [[Example]] Learn from an example
  * [[Filemode]] Support for file modes, users and groups
  * [[FilemodeExample]] Example for using file mode support
+ * [[Visitors]] Inspecting the directory structure
  * [[KnownIssues]] Known issues
 
 ## Latest news
