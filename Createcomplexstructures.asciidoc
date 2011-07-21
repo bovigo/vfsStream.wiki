@@ -26,3 +26,5 @@ the resulting directory tree will look like this:
 ----
 
 Arrays will become directories with their key as directory name, and strings becomes files with their key as file name and their value as file content.
+
+If you need to modify other file or directory properties (especially permissions) please resort to the default API, this method is meant to create large structures more easily.
