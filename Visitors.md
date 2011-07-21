@@ -10,10 +10,10 @@ vfsStream also provides the `vfsStreamStructureVisitor` which creates a similar 
                                                               'baz.txt' => 'world'
                                                         ),
                                               'foo.txt' => ''
-                                            ),
-                            ),
-                            vfsStream::inspect(new vfsStreamStructureVisitor())->getStructure();
-        );
+                                        ),
+                        ),
+                        vfsStream::inspect(new vfsStreamStructureVisitor())->getStructure();
+    );
 
 This way you can make sure the the overall structure after an operation like `unlink()` or `rename()` is still correct without having to test a bunch of directories and files.
 
