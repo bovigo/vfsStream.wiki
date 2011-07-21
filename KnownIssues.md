@@ -1,5 +1,9 @@
 # Known issues
 
+Issues that exist because no one implemented them:
+
+* support for `stream_set_blocking()`, `stream_set_timeout()` and `stream_set_write_buffer()`
+
 Issues that can not be fixed:
 
 * `realpath()` does not work with any other URLs than pure filenames
