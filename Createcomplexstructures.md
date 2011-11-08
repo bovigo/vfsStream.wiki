@@ -26,3 +26,13 @@ the resulting directory tree will look like this:
 Arrays will become directories with their key as directory name, and strings becomes files with their key as file name and their value as file content.
 
 If you need to modify other file or directory properties (especially permissions) please resort to the default API, this method is meant to create large structures more easily.
+
+Starting with release 0.11.0 the behaviour of `vfsStream::create();` changed a bit. While in 0.10.0 it completely replaced the directory structure this is not the case any more. It now only adds the given structure to an existing structure, either to the directory given with the second parameter, or to the root directory without removing any other childs of the root directory:
+
+    vfsStream::create($structure, $dir); // adds $structure as child to $dir
+    vfsStream::create($structure); // adds $structure to the root directory
+
+ If you want to replace the whole directory tree you can use the `vfsStream::setup()` method which now has a third parameter:
+
+    vfsStream::setup('root', null, $structure); // adds $structure to the fresh root directory.
+
