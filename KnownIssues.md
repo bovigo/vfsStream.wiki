@@ -7,7 +7,6 @@ Issues that exist because no one implemented them:
 Issues that can not be fixed:
 
 * `realpath()`, `symlink()` and `SplFileInfo::getRealPath()` do not work with any other URLs than pure filenames
-* `chmod()`, `chown()` and `chgrp()` can not be used in conjunction with vfsStream URLs due to limitations of stream wrappers, which do not support changing file modes, owners or owner groups. **Update:** Probably this can be fixed with PHP 5.4, which adds support for this to stream wrappers.
-* `touch()` does not work with any other URLs than pure filenames.
+* `touch()`, `chmod()`, `chown()` and `chgrp()` can not be used in conjunction with vfsStream URLs due to limitations of stream wrappers, which do not support changing file modes, owners or owner groups. **Update:** This can be fixed with PHP 5.4, which adds support for this to stream wrappers. Support still has to be implemented, see issue #15.
 * `ext/zip` seems not to support userland stream wrappers, so it can not be used in conjunction with vfsStream
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
