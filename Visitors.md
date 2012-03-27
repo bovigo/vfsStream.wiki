@@ -18,3 +18,5 @@ vfsStream also provides the `vfsStreamStructureVisitor` which creates a similar 
 This way you can make sure the overall structure after an operation like `unlink()` or `rename()` is still correct without having to test a bunch of directories and files.
 
 If none of the delivered visitor implementations fit one can create another implementation of the `vfsStreamVisitor` interface, best by extending from `vfsStreamAbstractVisitor` which delivers a default implementation for the `vfsStreamVisitor::visit()` method.
+
+_**Note: since version 1.0.0 the visitor interface and classes are namespaced with `org\bovigo\vfs\visitor`.**_
