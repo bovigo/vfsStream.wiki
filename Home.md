@@ -6,6 +6,8 @@ vfsStream is a stream wrapper for a virtual file system that may be helpful in u
 
 ## Get started
 
+Please note: Starting with version 1.0.0 the namespace of classes in vfsStream is `org\bovigo\vfs`. For the sake of simplicity this namespace part is omitted in any of the following documentation pages throughout the text. Versions before 1.0.0 don't have a namespace.
+
  * [Requirements](wiki/Requirements)
  * [Download and install vfsStream](wiki/Install)
  * [Learn from an example](wiki/Example)
