@@ -3,18 +3,7 @@
 Let's take the Example class again and modify it a bit:
 
     <?php
-    /**
-     * Example class.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    /**
-     * Example class.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
+    namespace org\bovigo\vfs\example;
     class FilemodeExample
     {
         /**
@@ -68,21 +57,8 @@ Let's take the Example class again and modify it a bit:
 So how do we make sure that the new directory created in `setDirectory()` has the correct file mode? Without vfsStream a test could look like this:
 
     <?php
-    /**
-     * Test case for class FilemodeExample.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    require_once 'PHPUnit/Framework.php';
-    require_once 'FilemodeExample.php';
-    /**
-     * Test case for class FilemodeExample.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    class FileModeExampleTestCaseOldWay extends PHPUnit_Framework_TestCase
+    namespace org\bovigo\vfs\example;
+    class FileModeExampleTestCaseOldWay extends \PHPUnit_Framework_TestCase
     {
         /**
          * set up test environmemt
@@ -141,22 +117,9 @@ Again we need to have `setUp()` and `tearDown()` methods to make sure that befor
 Again, we will use vfsStream to simplify and improve the test:
 
     <?php
-    /**
-     * Test case for class FilemodeExample.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    require_once 'PHPUnit/Framework.php';
-    require_once 'vfsStream/vfsStream.php';
-    require_once 'FilemodeExample.php';
-    /**
-     * Test case for class Example.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    class FilemodeExampleTestCaseWithVfsStream extends PHPUnit_Framework_TestCase
+    namespace org\bovigo\vfs\example;
+    use org\bovigo\vfs\vfsStream;
+    class FilemodeExampleTestCaseWithVfsStream extends \PHPUnit_Framework_TestCase
     {
         /**
          * set up test environmemt
