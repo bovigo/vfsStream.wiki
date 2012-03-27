@@ -3,24 +3,13 @@
 So, what is vfsStream good for? The best way to show is with a little example. Suppose, we have class like this:
 
     <?php
-    /**
-     * Example class.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    /**
-     * Example class.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
+    namespace org\bovigo\vfs\example;
     class Example
     {
         /**
          * id of the example
          *
-             * @var  string
+         * @var  string
          */
         protected $id;
         /**
@@ -60,21 +49,8 @@ So, what is vfsStream good for? The best way to show is with a little example. S
 Of course we want to have a test case for the `setDirectory()` method. How do we test that the directory is created when we set the directory? Here is how you could do it the old way:
 
     <?php
-    /**
-     * Test case for class Example.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    require_once 'PHPUnit/Framework.php';
-    require_once 'Example.php';
-    /**
-     * Test case for class Example.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    class ExampleTestCaseOldWay extends PHPUnit_Framework_TestCase
+    namespace org\bovigo\vfs\example;
+    class ExampleTestCaseOldWay extends \PHPUnit_Framework_TestCase
     {
         /**
          * set up test environmemt
@@ -117,22 +93,9 @@ This solution has several drawbacks. One of them is that in case our test dies b
 But how can we prevent such problems? The best way would be, if there would never be any real operation in the file system. I mean, you do not use real databases in unit tests, why should you use the real file system then? This is where vfsStream comes into play. The same test using vfsStream could look like this:
 
     <?php
-    /**
-     * Test case for class Example.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    require_once 'PHPUnit/Framework.php';
-    require_once 'vfsStream/vfsStream.php';
-    require_once 'Example.php';
-    /**
-     * Test case for class Example.
-     *
-     * @package     stubbles_vfs
-     * @subpackage  examples
-     */
-    class ExampleTestCaseWithVfsStream extends PHPUnit_Framework_TestCase
+    namespace org\bovigo\vfs\example;
+    use org\bovigo\vfs\vfsStream;
+    class ExampleTestCaseWithVfsStream extends \PHPUnit_Framework_TestCase
     {
         /**
          * set up test environmemt
