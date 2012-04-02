@@ -24,7 +24,7 @@ Latest news about vfsStream can be found at the [Stubblog](http://www.stubbles.o
 
 ## API Documentation
 
-Will be back soon.
+[Available here.](http://vfs.bovigo.org/apidoc/)
 
 ## Developers 
 
