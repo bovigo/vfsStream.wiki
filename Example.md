@@ -98,11 +98,16 @@ But how can we prevent such problems? The best way would be, if there would neve
     class ExampleTestCaseWithVfsStream extends \PHPUnit_Framework_TestCase
     {
         /**
+         * @var  vfsStreamDirectory
+         */
+        private $root;
+
+        /**
          * set up test environmemt
          */
         public function setUp()
         {
-            vfsStream::setup('exampleDir');
+            $this->root = vfsStream::setup('exampleDir');
         }
     
         /**
@@ -111,9 +116,9 @@ But how can we prevent such problems? The best way would be, if there would neve
         public function testDirectoryIsCreated()
         {
             $example = new Example('id');
-            $this->assertFalse(vfsStreamWrapper::getRoot()->hasChild('id'));
+            $this->assertFalse($this->root->hasChild('id'));
             $example->setDirectory(vfsStream::url('exampleDir'));
-            $this->assertTrue(vfsStreamWrapper::getRoot()->hasChild('id'));
+            $this->assertTrue($this->root->hasChild('id'));
         }
     }
     ?>
