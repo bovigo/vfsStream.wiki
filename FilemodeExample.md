@@ -122,11 +122,16 @@ Again, we will use vfsStream to simplify and improve the test:
     class FilemodeExampleTestCaseWithVfsStream extends \PHPUnit_Framework_TestCase
     {
         /**
+         * @var  vfsStreamDirectory
+         */
+        private $root;
+
+        /**
          * set up test environmemt
          */
         public function setUp()
         {
-            vfsStream::setup('exampleDir');
+            $this->root = vfsStream::setup('exampleDir');
         }
     
         /**
@@ -136,7 +141,7 @@ Again, we will use vfsStream to simplify and improve the test:
         {
             $example = new FilemodeExample('id');
             $example->setDirectory(vfsStream::url('exampleDir'));
-            $this->assertEquals(0700, vfsStreamWrapper::getRoot()->getChild('id')->getPermissions());
+            $this->assertEquals(0700, $this->root->getChild('id')->getPermissions());
         }
     
         /**
@@ -146,7 +151,7 @@ Again, we will use vfsStream to simplify and improve the test:
         {
             $example = new FilemodeExample('id', 0755);
             $example->setDirectory(vfsStream::url('exampleDir'));
-            $this->assertEquals(0755, vfsStreamWrapper::getRoot()->getChild('id')->getPermissions());
+            $this->assertEquals(0755, $this->root->getChild('id')->getPermissions());
         }
     }
     ?>
