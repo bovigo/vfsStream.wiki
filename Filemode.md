@@ -41,10 +41,6 @@ On existing file and directory instances simply call the `vfsStreamContent::chmo
 
 The umask setting is ignored by vfsStream. However, starting with version 0.8.0 vfsStream provides its own umask mechanism. To enable this the method `vfsStream::umask()` can be used. It works the same way as PHP's native `umask()` function, but of course only applies to vfsStream URLs.
 
-## vfsStream and `chmod()`
-
-Because `chmod()` only works with real files and PHP stream wrappers provide no way to set the file mode `chmod()` can not be used with vfsStream URLs. Doing so will return `false` from the function and yield a warning `chmod(): No such file or directory` with PHP < 5.3, and `chmod(): Invalid argument` with PHP >= 5.3.
-
 # Users and groups
 
 By default new files and directories will be owned by the current user and group of the process the test is running in. On Windows both will be 0 (meaning root) by default.
@@ -65,6 +61,14 @@ The `vfsStream` class defines several constants which can be used for more clari
 
 `vfsStream::OWNER_ROOT, vfsStream::OWNER_USER_1, vfsStream::OWNER_USER_2, vfsStream::GROUP_ROOT, vfsStream::GROUP_USER_1, vfsStream::GROUP_USER_2`
 
+## vfsStream and `chmod()`
+
+_**Only applies to versions < 1.1.0**_
+
+Because `chmod()` only works with real files and PHP stream wrappers provide no way to set the file mode `chmod()` can not be used with vfsStream URLs. Doing so will return `false` from the function and yield a warning `chmod(): No such file or directory` with PHP < 5.3, and `chmod(): Invalid argument` with PHP >= 5.3.
+
 ## vfsStream and `chown()` and `chgrp()`
+
+_**Only applies to versions < 1.1.0**_
 
 Both `chown()` and `chgrp()` can not be applied to a vfsStream URL because PHP stream wrappers provide no way to set the file owner with `chown()` or group with `chgrp()`. Both functions will return `false` if applied to a vfsStream URL, on Linux system they additionally will yield a warning.
