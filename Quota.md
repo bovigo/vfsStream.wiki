@@ -8,7 +8,8 @@ Sometimes it may be useful to test what happens when the application runs out of
     vfsStream::setQuota(10); // set quota to 10 bytes
     // issues a warning: file_put_contents(): Only 10 of 11 bytes written, possibly out of free disk space
     $bytesWritten = file_put_contents(vfsStream::url('root/file.txt'), '12345678901');
-    echo 'Bytes written: ' . $bytedWritten;  // displays "Bytes written: 10"
+    echo 'Bytes written: ' . $bytesWritten;  // displays "Bytes written: 10"
+    echo $root->getChild('file.txt')->getContents(); // displays "1234567890"
 
 These are the rules for using a quota:
 
