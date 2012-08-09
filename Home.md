@@ -16,6 +16,7 @@ Please note: Starting with version 1.0.0 the namespace of classes in vfsStream i
  * [Create complex directory structures](wiki/CreateComplexStructures)
  * [Copy directory structure from file system](wiki/CopyFromFileSystem)
  * [Inspecting the directory structure](wiki/Visitors)
+ * [Using quota limit](wiki/Quota)
  * [Known issues](wiki/KnownIssues)
 
 ## Latest news
