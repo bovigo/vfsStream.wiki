@@ -63,12 +63,12 @@ The `vfsStream` class defines several constants which can be used for more clari
 
 ## vfsStream and `chmod()`
 
-_**Only applies to versions < 1.1.0**_
+_**Only applies to versions < 1.1.0 or PHP < 5.4**_
 
 Because `chmod()` only works with real files and PHP stream wrappers provide no way to set the file mode `chmod()` can not be used with vfsStream URLs. Doing so will return `false` from the function and yield a warning `chmod(): No such file or directory` with PHP < 5.3, and `chmod(): Invalid argument` with PHP >= 5.3.
 
 ## vfsStream and `chown()` and `chgrp()`
 
-_**Only applies to versions < 1.1.0**_
+_**Only applies to versions < 1.1.0 or PHP < 5.4**_
 
 Both `chown()` and `chgrp()` can not be applied to a vfsStream URL because PHP stream wrappers provide no way to set the file owner with `chown()` or group with `chgrp()`. Both functions will return `false` if applied to a vfsStream URL, on Linux system they additionally will yield a warning.
