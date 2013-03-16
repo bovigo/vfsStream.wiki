@@ -10,3 +10,4 @@ Issues that can not be fixed:
 * `ext/zip` seems not to support userland stream wrappers, so it can not be used in conjunction with vfsStream
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
 * `file_put_contents()` together with `LOCK_EX` does not work with vfsStream URLs
+* `glob()` does not work, see [issue #2](http://github.com/mikey179/vfsStream/issues/2)
