@@ -2,15 +2,17 @@
 
 Since version 0.10.0 one can create complex directory structures quite easily: `$root = vfsStream::create($structure);` Assumed `$structure` contains an array like this:
 
-    array('Core' = array('AbstractFactory' => array('test.php'    => 'some text content',
-                                                    'other.php'   => 'Some more text content',
-                                                    'Invalid.csv' => 'Something else',
-                                              ),
-                         'AnEmptyFolder'   => array(),
-                         'badlocation.php' => 'some bad content',
-                   )
-    )
-
+        $structure = array(
+                'Core' => array(
+                    'AbstractFactory' => array(
+                        'test.php' => 'some text content',
+                        'other.php' => 'Some more text content',
+                        'Invalid.csv' => 'Something else',
+                    ),
+                'AnEmptyFolder' => array(),
+                'badlocation.php' => 'some bad content',
+            )
+        );
 
 the resulting directory tree will look like this:
 
