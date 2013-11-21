@@ -2,6 +2,7 @@
 
 Let's take the Example class again and modify it a bit:
 
+```php
     <?php
     namespace org\bovigo\vfs\example;
     class FilemodeExample
@@ -53,9 +54,10 @@ Let's take the Example class again and modify it a bit:
         // more source code here...
     }
     ?>
-
+```
 So how do we make sure that the new directory created in `setDirectory()` has the correct file mode? Without vfsStream a test could look like this:
 
+```php
     <?php
     namespace org\bovigo\vfs\example;
     class FileModeExampleTestCaseOldWay extends \PHPUnit_Framework_TestCase
@@ -111,11 +113,13 @@ So how do we make sure that the new directory created in `setDirectory()` has th
         }
     }
     ?>
+```
 
 Again we need to have `setUp()` and `tearDown()` methods to make sure that before and after the test the directory does not exist. But the worst part are the testcases itself. First we have to separate if we are on a Windows platform - on windows new directories always will have `0777` as filemode, regardless of what `mkdir()` receives as parameter, making both test cases the same. But even if we are on a file system which has real file modes the assertion looks quite ugly and makes not clear on the first view what the assertion is about.
 
 Again, we will use vfsStream to simplify and improve the test:
 
+```php
     <?php
     namespace org\bovigo\vfs\example;
     use org\bovigo\vfs\vfsStream;
@@ -155,5 +159,6 @@ Again, we will use vfsStream to simplify and improve the test:
         }
     }
     ?>
+```
 
 Again, no `tearDown()` method is required any more. Additionally we made the test independent from the OS - it's the same for all. And due to the usage of vfsStream methods the intention of the assertion gets more clear compared to the conventional test without vfsStream.
