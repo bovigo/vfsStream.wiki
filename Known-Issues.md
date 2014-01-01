@@ -11,3 +11,4 @@ Issues that can not be fixed:
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
 * `file_put_contents()` together with `LOCK_EX` does not work with vfsStream URLs
 * `glob()` does not work, see [issue #2](http://github.com/mikey179/vfsStream/issues/2)
+* `touch()`, `chown()`, `chgrp()` and `chmod()` only work with PHP >= 5.4 because support of stream wrappers for those functions was first added with PHP 5.4, see [issue #56](http://github.com/mikey179/vfsStream/issues/56). With PHP 5.3 an error with the message "Unable to create file vfs://... because No such file or directory" will be raised
