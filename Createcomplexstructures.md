@@ -25,7 +25,7 @@ the resulting directory tree will look like this:
      | \- Invalid.csv
      \- AnEmptyFolder
 
-Arrays will become directories with their key as directory name, and strings becomes files with their key as file name and their value as file content.
+Arrays will become directories with their key as directory name, and strings becomes files with their key as file name and their value as file content. Mind that defining a value for the files is mandatory or the file will not be created.
 
 If you need to modify other file or directory properties (especially permissions) please resort to the default API, this method is meant to create large structures more easily.
 
