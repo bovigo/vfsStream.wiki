@@ -13,3 +13,4 @@ Issues that can not be fixed:
 * `glob()` does not work, see [issue #2](http://github.com/mikey179/vfsStream/issues/2)
 * `touch()`, `chown()`, `chgrp()` and `chmod()` only work with PHP >= 5.4 because support of stream wrappers for those functions was first added with PHP 5.4, see [issue #56](http://github.com/mikey179/vfsStream/issues/56). With PHP 5.3 an error with the message "Unable to create file vfs://... because No such file or directory" will be raised
 * If you set a modified time, you must call `clearstatcache()` in order for `filemtime()` to return the new value.
+* In PHPUnit, if you use an object with destructor that writes to a vfsStream URL, make sure to manually destroy the object in the test or in `tearDown()`. Otherwise you'll get a warning due to vfsStream being unavailable to open the stream.
