@@ -21,7 +21,7 @@ var_dump(filesize($largefile->url())); // int(107374182400)
 
 Please note that the content of the large file when read consists of spaces only. However, if one writes something into it and reads this portion of the file afterwards, it will of course contain what was originally written at these offsets.
 
-The `LargeFileContent` class provides three factory methods which ease the creation of large files:
+The `org\bovigo\vfs\content\LargeFileContent` class provides three factory methods which ease the creation of large files:
 
  * `LargeFileContent::withGigabytes($gigabyte)` will create a file content which is as large as the given amount of Gigabyte
  * `LargeFileContent::withMegabytes($megabyte)` will create a file content which is as large as the given amount of Megabyte
