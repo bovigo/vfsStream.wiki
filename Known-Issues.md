@@ -6,7 +6,12 @@ Issues that exist because no one implemented them:
 
 Issues that can not be fixed:
 
-* `chdir()`, `realpath()`, `symlink()` and `SplFileInfo::getRealPath()` do not work with any other URLs than pure filenames, as they are just thin wrappers around the native C functions and therefore do not support userland stream wrappers like vfs
+* Some PHP functions do not work with any other URLs than pure filenames, as they are just thin wrappers around the native C functions and therefore do not support userland stream wrappers like vfs. Currently these functions are known:
+  * `chdir()`
+  * `realpath()`
+  * `symlink()`
+  * `SplFileInfo::getRealPath()`
+  * There may be more - in case a function you use does not work correctly with vfsStream URLs check the PHP manual for this function if it mentions a similar native C function.
 * `ext/zip` seems not to support userland stream wrappers, so it can not be used in conjunction with vfsStream
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
 * `file_put_contents()` together with `LOCK_EX` does not work with vfsStream URLs
