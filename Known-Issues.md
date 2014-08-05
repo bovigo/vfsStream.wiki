@@ -11,7 +11,7 @@ Issues that can not be fixed:
   * `realpath()`
   * `symlink()`
   * `SplFileInfo::getRealPath()`
-  * `tempnam()'
+  * `tempnam()`
   * There may be more - in case a function you use does not work correctly with vfsStream URLs check the PHP manual for this function if it mentions a similar native C function.
 * `ext/zip` seems not to support userland stream wrappers, so it can not be used in conjunction with vfsStream
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
