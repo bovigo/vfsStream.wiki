@@ -18,6 +18,7 @@ Please note: Starting with version 1.0.0 the namespace of classes in vfsStream i
  * [Inspecting the directory structure](wiki/Visitors)
  * [Using quota limit](wiki/Quota)
  * [Mocking large files](wiki/MockingLargeFiles)
+ * [Block devices](wiki/BlockDevices)
  * [Known issues](wiki/Known-Issues)
 
 ## Latest news
