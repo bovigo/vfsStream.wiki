@@ -34,6 +34,8 @@ vfsStream is currently developed by:
 
  * Frank Kleine (mikey179, http://frankkleine.de/)
 
+It also contains [contributions from various developers](../../graphs/contributors).
+
 ## License
 
 vfsStream is published under the [BSD license](https://github.com/mikey179/vfsStream/blob/master/LICENSE).
