@@ -5,7 +5,8 @@ $root = vfsStream::setup();
 
 $block = new vfsStreamBlock('blockDevice');
 
-// Since in a real file system, block devices are really just files, vfs handles it the same way
+// Since in a real file system, block devices are really just files
+// vfs handles it the same way
 $block->withContent('Content in block device');
 
 
