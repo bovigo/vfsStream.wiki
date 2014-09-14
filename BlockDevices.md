@@ -1,12 +1,14 @@
-Added in 1.4.0 Block devices can also be mocked in the filesystem. Allowing checks from commands like `filetype` to return `block`, while internally acting like a file. The block devices can be added like any other object in vfs.
+_Available since release 1.4.0_
+
+Block devices can also be mocked in the filesystem. Allowing checks from commands like `filetype` to return `block`, while internally acting like a file. The block devices can be added like any other object in vfs.
 
 ```php
 $root = vfsStream::setup();
 
-$block = new vfsStreamBlock('blockDevice');
+$block = vfsStream::newBlock('blockDevice');
 
 // Since in a real file system, block devices are really just files
-// vfs handles it the same way
+// vfsStream handles it the same way
 $block->withContent('Content in block device');
 
 
