@@ -1,4 +1,3 @@
-
 # Learn from an example
 
 So, what is vfsStream good for? The best way to show is with a little example. Suppose, we have class like this:
@@ -100,7 +99,8 @@ But how can we prevent such problems? The best way would be, if there would neve
 ```php
 <?php
 namespace org\bovigo\vfs\example;
-use org\bovigo\vfs\vfsStream;
+use org\bovigo\vfs\vfsStream,
+    org\bovigo\vfs\vfsStreamDirectory;
 class ExampleTestCaseWithVfsStream extends \PHPUnit_Framework_TestCase
 {
     /**
