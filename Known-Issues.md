@@ -9,7 +9,7 @@ Issues that can not be fixed:
 * Some PHP functions do not work with any other URLs than pure filenames, as they are just thin wrappers around the native C functions and therefore do not support userland stream wrappers like vfs. Currently these functions are known:
   * `chdir()`
   * `realpath()`
-  * `symlink()`
+  * `link()`, `symlink()`, `readlink()`, `linkinfo()`
   * `SplFileInfo::getRealPath()`
   * `tempnam()`
   * There may be more - in case a function you use does not work correctly with vfsStream URLs check the PHP manual for this function if it mentions a similar native C function.
