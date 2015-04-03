@@ -16,7 +16,7 @@ Issues that can not be fixed:
 * `ext/zip` seems not to support userland stream wrappers, so it can not be used in conjunction with vfsStream
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
 * `file_put_contents()` together with `LOCK_EX` does not work with vfsStream URLs
-* `glob()` does not work, see [issue #2](http://github.com/mikey179/vfsStream/issues/2)
+* `glob()` does not work, see [issue #2](http://github.com/mikey179/vfsStream/issues/2). If you really need `glob()` and want to test it with vfsStream, check out [webmozart/glob](https://github.com/webmozart/glob/issues/3).
 * `touch()`, `chown()`, `chgrp()` and `chmod()` only work with PHP >= 5.4 because support of stream wrappers for those functions was first added with PHP 5.4, see [issue #56](http://github.com/mikey179/vfsStream/issues/56). With PHP 5.3 an error with the message "Unable to create file vfs://... because No such file or directory" will be raised
 * If you set a modified time, you must call `clearstatcache()` in order for `filemtime()` to return the new value.
 * If you use an object with a destructor that opens a vfsStream URL, vfsStream can become unavailable before the open occurs, causing it to fail with a WARNING. E.g. in PHPUnit, make sure to manually destroy the object in the test or in `tearDown()`.
