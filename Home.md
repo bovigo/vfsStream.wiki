@@ -21,6 +21,10 @@ Please note: Starting with version 1.0.0 the namespace of classes in vfsStream i
  * [Block devices](wiki/BlockDevices)
  * [Known issues](wiki/Known-Issues)
 
+## vfsStream examples
+
+The repository [vfsStream-examples](https://github.com/mikey179/vfsStream-examples) features some more code examples for the topics documented above.
+
 ## Latest news
 
 Latest news about vfsStream can be found at the [Stubblog](http://www.stubbles.org/categories/5-vfsStream).
