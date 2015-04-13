@@ -136,8 +136,9 @@ Note: when checking children with `hasChild()` or retrieving children with `getC
 
 ```php
 <?php
+// assume $directory is has url vfs://root/path/to/directory
 if ($directory->hasChild('foo/bar/baz.txt')) {
-    // retrieve file permissions of vfs://root/path/to/foo/bar/baz.txt
+    // retrieve file permissions of vfs://root/path/to/directory/foo/bar/baz.txt
     $bazPermissions = $directory->getChild('foo/bar/baz.txt')->getPermissions();
 }
 ```
