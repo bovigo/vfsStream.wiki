@@ -131,3 +131,13 @@ class ExampleTestCaseWithVfsStream extends \PHPUnit_Framework_TestCase
 ```
 
 This has several advantages: no `tearDown()` method is required any more, nothing happens on the real file system but just in memory. The test case itself is much shorter, and with vfsStream you can guarantee and control what the file system environment will look like, as it is completely virtual and not influenced by any other operation that might take place while executing the test.
+
+Note: when checking children with `hasChild()` or retrieving children with `getChild()` it is possible to specify a complete path, not only a single child:
+
+```php
+<?php
+if ($directory->hasChild('foo/bar/baz.txt')) {
+    // retrieve file permissions of vfs://root/path/to/foo/bar/baz.txt
+    $bazPermissions = $directory->getChild('foo/bar/baz.txt')->getPermissions();
+}
+```
