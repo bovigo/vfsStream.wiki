@@ -16,7 +16,7 @@ $largeFile = vfsStream::newFile('large.txt')
 Now the file will report it is 100 Gigabyte in size:
 
 ```php
-var_dump(filesize($largefile->url())); // int(107374182400)
+var_dump(filesize($largeFile->url())); // int(107374182400)
 ```
 
 Please note that the content of the large file when read consists of spaces only. However, if one writes something into it and reads this portion of the file afterwards, it will of course contain what was originally written at these offsets.
