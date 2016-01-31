@@ -1,6 +1,6 @@
 This page provides an overview of vfsStream functionality.
 
-The full machine generated documentation is available at http://api.stubbles.net/docs/vfsStream/.
+The full machine generated documentation is available at http://vfs.bovigo.org/apidoc/.
 
 # Initializing
 
