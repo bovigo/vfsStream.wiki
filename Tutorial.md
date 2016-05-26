@@ -18,7 +18,7 @@ You can now manipulate files using all the standard PHP functions. To do this, y
 
 ```php
 vfsStream::setup('home');
-$file = vfsStream::url('home/test.xt');
+$file = vfsStream::url('home/test.txt');
 file_put_contents($file, "The new contents of the file");
 ```
 
