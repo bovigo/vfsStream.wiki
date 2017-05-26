@@ -21,3 +21,4 @@ Issues that can not be fixed:
 * If you set a modified time, you must call `clearstatcache()` in order for `filemtime()` to return the new value.
 * If you use an object with a destructor that opens a vfsStream URL, vfsStream can become unavailable before the open occurs, causing it to fail with a WARNING. E.g. in PHPUnit, make sure to manually destroy the object in the test or in `tearDown()`.
 * `stream_resolve_include_path()` does not resolve absolute vfsStream URLs. See [vfsStreamResolveIncludePathTestCase.php](https://github.com/mikey179/vfsStream/blob/master/src/test/php/org/bovigo/vfs/vfsStreamResolveIncludePathTestCase.php) about what does work with vfsStream URLs, though.
+* Setting ini key `'error_log'` to a vfsStream url doesn't work with `error_log('some message');`, as the underlying implementation in PHP doesn't respect stream wrappers. Using `error_log('foo', 3, vfsStream::url('error/error.log'));` works, though.
