@@ -6,7 +6,7 @@ In your application or dependent library root directory, create a _composer.json
 
 In the _require_ or alternatively in the _require-dev_ section, add the following dependency:
 
-    "mikey179/vfsStream": "$VERSION"
+    "mikey179/vfsstream": "$VERSION"
 
 with _$VERSION_ being one of the versions available at [Packagist](http://packagist.org/packages/mikey179/vfsStream).
 
