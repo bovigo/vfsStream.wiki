@@ -23,11 +23,7 @@ Please note: Starting with version 1.0.0 the namespace of classes in vfsStream i
 
 ## vfsStream examples
 
-The repository [vfsStream-examples](https://github.com/mikey179/vfsStream-examples) features some more code examples for the topics documented above.
-
-## Latest news
-
-Latest news about vfsStream can be found at the [Stubblog](http://www.stubbles.org/categories/5-vfsStream).
+The repository [vfsStream-examples](https://github.com/bovigo/vfs-stream-examples) features some more code examples for the topics documented above.
 
 ## API Documentation
 
@@ -39,8 +35,8 @@ vfsStream is currently developed by:
 
  * Frank Kleine (mikey179, http://frankkleine.de/)
 
-It also contains [contributions from various developers](/mikey179/vfsStream/graphs/contributors).
+It also contains [contributions from various developers](/bovigo/vfsStream/graphs/contributors).
 
 ## License
 
-vfsStream is published under the [BSD license](https://github.com/mikey179/vfsStream/blob/master/LICENSE).
+vfsStream is published under the [BSD license](https://github.com/bovigo/vfsStream/blob/master/LICENSE).
