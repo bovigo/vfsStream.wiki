@@ -10,13 +10,3 @@ In the _require_ or alternatively in the _require-dev_ section, add the followin
 
 with _$VERSION_ being one of the versions available at [Packagist](http://packagist.org/packages/mikey179/vfsStream).
 
-## For versions < 1.0.0
-
-vfsStream can be installed using the [PEAR Installer](http://pear.php.net/) from http://pear.bovigo.org/.
-
-If the PEAR installer is available on your system, you only need to execute the following commands:
-
-    $ pear channel-discover pear.bovigo.org
-    $ pear install bovigo/vfsStream-beta
-
-If you already registered the pear.bovigo.org channel before you can skip the first command.
