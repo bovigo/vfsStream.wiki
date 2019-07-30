@@ -15,6 +15,7 @@ Issues that can not be fixed:
   * There may be more - in case a function you use does not work correctly with vfsStream URLs check the PHP manual for this function if it mentions a similar native C function.
 * `ext/zip` seems not to support userland stream wrappers, so it can not be used in conjunction with vfsStream
 * `is_executable()` on a vfsStream directory always returns false - this is a problem with PHP itself, see comments on the [is_executable() manual page](http://php.net/is_executable)
+  * As of **PHP 7.3**, [this behavior has changed and now correctly returns `true` when called on directories](https://github.com/php/php-src/commit/94b4abdbc4d).
 * `file_put_contents()` together with `LOCK_EX` does not work with vfsStream URLs
 * `glob()` does not work, see [issue #2](http://github.com/mikey179/vfsStream/issues/2). If you really need `glob()` and want to test it with vfsStream, check out [webmozart/glob](https://github.com/webmozart/glob/issues/3).
 * `touch()`, `chown()`, `chgrp()` and `chmod()` only work with PHP >= 5.4 because support of stream wrappers for those functions was first added with PHP 5.4, see [issue #56](http://github.com/mikey179/vfsStream/issues/56). With PHP 5.3 an error with the message "Unable to create file vfs://... because No such file or directory" will be raised
