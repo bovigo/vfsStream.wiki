@@ -25,15 +25,9 @@ Please note: Starting with version 1.0.0 the namespace of classes in vfsStream i
 
 The repository [vfsStream-examples](https://github.com/bovigo/vfs-stream-examples) features some more code examples for the topics documented above.
 
-## API Documentation
-
-[Available here.](http://vfs.bovigo.org/apidoc/)
-
 ## Developers 
 
-vfsStream is currently developed by:
-
- * Frank Kleine (mikey179, http://frankkleine.de/)
+See [vfsStream team](https://github.com/orgs/bovigo/teams/vfsstream).
 
 It also contains [contributions from various developers](/bovigo/vfsStream/graphs/contributors).
 
