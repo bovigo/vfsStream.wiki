@@ -33,5 +33,5 @@ $structure = array(
 
 Placing brackets around the filename will create a block device with the name enclosed inside it. The above example would be accessed:
 ```php
-filetype(vfsStream::url('root/BlockDevice');
+filetype(vfsStream::url('root/BlockDevice'));
 ```
