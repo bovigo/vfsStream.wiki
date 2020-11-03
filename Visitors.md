@@ -6,14 +6,22 @@ The second parameter of `vfsStream::inspect()` is the directory you want to insp
 
 vfsStream also provides the `vfsStreamStructureVisitor` which creates a similar structure which can be used for `vfsStream::create()`. It can also be used to do something like this:
 
-    $this->assertEquals(array('root' => array('test' => array('foo'     => array('test.txt' => 'hello'),
-                                                              'baz.txt' => 'world'
-                                                        ),
-                                              'foo.txt' => ''
-                                        ),
-                        ),
-                        vfsStream::inspect(new vfsStreamStructureVisitor())->getStructure();
-    );
+```php
+$this->assertEquals(
+    [
+        'root' => [
+            'test' => [
+                'foo' => ['test.txt' => 'hello'],
+                'baz.txt' => 'world',
+            ],
+            'foo.txt' => '',
+        ],
+    ],
+    vfsStream::inspect(new vfsStreamStructureVisitor())
+        ->getStructure();
+);
+```
+
 
 This way you can make sure the overall structure after an operation like `unlink()` or `rename()` is still correct without having to test a bunch of directories and files.
 
