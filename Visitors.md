@@ -18,7 +18,7 @@ $this->assertEquals(
         ],
     ],
     vfsStream::inspect(new vfsStreamStructureVisitor())
-        ->getStructure();
+        ->getStructure()
 );
 ```
 
